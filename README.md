@@ -9,7 +9,7 @@ Internship opportunities, seminars, competitions, and student activities are oft
 A proposed university service that brings internship opportunities and activities together in one place. Each listing would include key information, such as the field, organizing institution, and registration deadline.
 
 ## Target Users
-- University students looking for relevant opportunities.
+- University students seeking for relevant opportunities.
 - Student organizations and university departments that announce opportunities and activities.
 
 ## Expected Benefits
