@@ -16,3 +16,12 @@ A proposed university service that brings internship opportunities and activitie
 - Makes it easier to find relevant opportunities and activities.
 - Helps students keep track of registration deadlines.
 - Brings announcements from different sources together in one place.
+
+## Opportunity Information
+
+Each opportunity listing may include:
+- Opportunity title
+- Field or category
+- Organizing institution
+- Registration deadline
+- Link or instructions for applying
