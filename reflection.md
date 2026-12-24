@@ -1,9 +1,8 @@
 # Team Reflection
+Before this I only used GitHub to download code, so the main thing I learned is what an issue, a branch and a pull request actually do. An issue is just a task, a branch is where you make your change without touching main, and a pull request is where the other person checks it before it gets merged.
 
-We kept one repository for the whole team. The README explains the problem, the proposed idea, the target users and the expected benefits, and we kept it short so it stays easy to read.
+The easiest step was opening the issues, because we already knew what we wanted to write.
 
-We split the work into three issues, and each of us worked on a separate branch and opened a pull request so the other could review it before merging.
+The hardest was the pull request and merge. I got confused about which branch was going into main, and I had to fix a comment from Mohab first.
 
-What worked: the issues made it clear who was doing what, and reviewing each other's changes caught a couple of wording problems before they reached the main branch.
-
-What we would do differently: we wrote the README before creating the issues, so some of the issues describe work that was already finished. Next time we would create the issues first and then work through them.
+Next time we would open the issues before writing the README, so no issue describes work that is already done.
