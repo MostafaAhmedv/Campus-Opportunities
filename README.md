@@ -6,7 +6,10 @@
 Internship opportunities, seminars, competitions, and student activities are often announced in different places. As a result, students may not hear about them or may miss registration deadlines.
 
 ## Proposed Idea
-A proposed university service that brings internship opportunities and activities together in one place. Each listing would include key information, such as the field, organizing institution, and registration deadline.
+- One university service that brings internship opportunities, seminars, competitions and student activities together in one place.
+- Students check one place instead of following several announcement channels.
+- University departments and student organizations publish their opportunities in the same place.
+- Listings stay short and consistent, so a student can compare opportunities at a glance
 
 ## Target Users
 - University students seeking relevant opportunities.
